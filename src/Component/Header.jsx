@@ -1,3 +1,5 @@
+// Composant Header : affiche le nom de l'application et le menu de navigation
+
 function Header() {
     return (
         <header>
