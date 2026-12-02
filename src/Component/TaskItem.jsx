@@ -1,3 +1,6 @@
+
+// Composant TaskItem : affiche une tâche avec son état, un bouton pour la terminer et un bouton pour la supprimer
+
 function TaskItem({ task, onComplete, onDelete }) {
     return (
         <div className="task">
