@@ -1,5 +1,7 @@
 import { useState } from "react";
 
+// Composant TaskForm : formulaire avec titre et description pour ajouter une tâche
+
 function TaskForm({ onAdd }) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
